@@ -1,0 +1,8 @@
+{
+  "newFileLocation": "folder",
+  "newFileFolderPath": "raw/articles",
+  "attachmentFolderPath": "raw/assets",
+  "useMarkdownLinks": true,
+  "newLinkFormat": "shortest",
+  "showUnsupportedFiles": false
+}

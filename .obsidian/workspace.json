@@ -1,0 +1,234 @@
+{
+  "main": {
+    "id": "4f3dfc2c9bb83ec7",
+    "type": "split",
+    "children": [
+      {
+        "id": "b2b1e0dbf7a7142b",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "a9feadb05756f2eb",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "Новая вкладка"
+            }
+          }
+        ]
+      },
+      {
+        "id": "9510dc7cafb6ebdb",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "ff50273507ab9eb0",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Граф"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "d72c1d7037382f6a",
+    "type": "split",
+    "children": [
+      {
+        "id": "347aaaf0a2f27910",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "1c768cb09ef9869a",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Файловый менеджер"
+            }
+          },
+          {
+            "id": "c7d9c87ba533c9c8",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Поиск"
+            }
+          },
+          {
+            "id": "4d69a6d66b804768",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Закладки"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "a71bc0e219311819",
+    "type": "split",
+    "children": [
+      {
+        "id": "4a1ab9c6df5365e7",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "07a1935170171cc3",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Добро пожаловать.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Обратные ссылки для Добро пожаловать"
+            }
+          },
+          {
+            "id": "8ab6adb88561817e",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Добро пожаловать.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Исходящие ссылки из Добро пожаловать"
+            }
+          },
+          {
+            "id": "b315321ef4df3afa",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Теги"
+            }
+          },
+          {
+            "id": "b1b65464927e59b5",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "Все свойства"
+            }
+          },
+          {
+            "id": "2120f8f078c09553",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Добро пожаловать.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Структура Добро пожаловать"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Меню быстрого перехода": false,
+      "graph:Граф": false,
+      "canvas:Создать новый холст": false,
+      "daily-notes:Сегодняшняя заметка": false,
+      "templates:Вставить шаблон": false,
+      "command-palette:Открыть палитру команд": false,
+      "bases:Создать новую базу": false,
+      "obsidian-local-images-plus:Local Images Plus  0.16.4\r\nLocalize attachments (plugin folder)": false
+    }
+  },
+  "active": "a9feadb05756f2eb",
+  "lastOpenFiles": [
+    "scripts/flush.log",
+    "docs/INDEX.md",
+    "docs/INDEX.md.tmp.73192.1777330718688",
+    "README.md",
+    "README.md.tmp.73192.1777330699701",
+    "docs/STRUCTURE.md",
+    "docs/COMPARISON-MEMPALACE.md",
+    "docs/MEMORY-COMPILER.md",
+    "docs/LIGHTRAG.md",
+    "docs/MULTI-AGENT.md",
+    "docs/OBSIDIAN.md",
+    "docs/EXAMPLES.md",
+    "docs/README.md",
+    "docs",
+    "MEMORY-COMPILER.md",
+    "MEMORY-COMPILER.md.tmp.73192.1777330439335",
+    "knowledge/qa",
+    "knowledge/connections",
+    "knowledge/concepts",
+    "knowledge",
+    "daily",
+    "uv.lock",
+    "temp-memory-compiler/README.md",
+    "temp-memory-compiler/AGENTS.md",
+    "COMPARISON-MEMPALACE.md",
+    "LIGHTRAG.md",
+    "VECTOR-SEARCH-COMPARISON.md",
+    "STRUCTURE.md",
+    "MULTI-AGENT.md",
+    "CLAUDE.md",
+    "AGENTS.md",
+    "Добро пожаловать.md"
+  ]
+}

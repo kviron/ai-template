@@ -1,0 +1,51 @@
+# .gitignore для LLM Wiki
+
+# LightRAG
+lightrag_cache/
+.env
+
+# Memory Compiler
+daily/
+knowledge/
+.venv/
+uv.lock
+
+# Временные файлы
+*.tmp
+*.temp
+.DS_Store
+Thumbs.db
+
+# Личные заметки (если не хотите коммитить)
+# raw/personal/
+# wiki/private/
+
+# Большие файлы (опционально)
+# raw/design-files/*.fig
+# raw/videos/
+
+# Логи и кеши
+*.log
+.cache/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Node modules если используете инструменты
+node_modules/
+package-lock.json
+yarn.lock
+
+# Python если используете скрипты
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Системные файлы Windows
+desktop.ini
+$RECYCLE.BIN/

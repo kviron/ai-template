@@ -1,0 +1,13 @@
+# Requirements для LightRAG интеграции
+
+# Core dependencies
+lightrag-hku>=0.1.0
+python-dotenv>=1.0.0
+pyyaml>=6.0
+
+# LLM providers (выберите один или несколько)
+openai>=1.0.0              # Для OpenAI API
+anthropic>=0.18.0          # Для Anthropic API (опционально)
+
+# Для локальных моделей через Ollama (опционально)
+# ollama>=0.1.0

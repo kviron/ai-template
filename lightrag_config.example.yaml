@@ -1,0 +1,26 @@
+# LightRAG Configuration для LLM Wiki
+
+# Модель для embeddings
+embedding_model: "text-embedding-3-small"  # OpenAI
+# embedding_model: "claude-3-haiku"        # Anthropic
+# embedding_model: "nomic-embed-text"      # Ollama (локально)
+
+# Модель для построения графа
+llm_model: "gpt-4o-mini"                   # OpenAI
+# llm_model: "claude-3-5-sonnet-20241022"  # Anthropic
+# llm_model: "llama3.1"                    # Ollama (локально)
+
+# Режим поиска по умолчанию
+default_search_mode: "hybrid"  # low, high, hybrid
+
+# Количество результатов
+top_k: 5
+
+# Директория кеша
+working_dir: "./lightrag_cache"
+
+# Автоиндексация при ingest
+auto_index: true
+
+# Язык
+language: "russian"
