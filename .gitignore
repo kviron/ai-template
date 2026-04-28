@@ -1,14 +1,14 @@
 # .gitignore для LLM Wiki
 
 # LightRAG
-lightrag_cache/
-.env
+ai-assistant/lightrag_cache/
+ai-assistant/.env
 
 # Memory Compiler
-daily/
-knowledge/
-.venv/
-uv.lock
+ai-assistant/daily/
+ai-assistant/knowledge/
+ai-assistant/.venv/
+ai-assistant/uv.lock
 
 # Временные файлы
 *.tmp

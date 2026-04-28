@@ -5,7 +5,9 @@
       "WebFetch(domain:github.com)",
       "WebFetch(domain:raw.githubusercontent.com)",
       "Bash(git clone *)",
-      "Bash(uv sync *)"
+      "Bash(uv sync *)",
+      "Bash(python -c \"import sys; sys.path.insert\\(0, 'ai-assistant/scripts'\\); from config import DAILY_DIR, KNOWLEDGE_DIR, AGENTS_FILE; print\\(f'DAILY_DIR: {DAILY_DIR}'\\); print\\(f'KNOWLEDGE_DIR: {KNOWLEDGE_DIR}'\\); print\\(f'AGENTS_FILE: {AGENTS_FILE}'\\)\")",
+      "Bash(uv run *)"
     ]
   }
 }

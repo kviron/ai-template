@@ -4,7 +4,11 @@ from pathlib import Path
 from datetime import datetime, timezone
 
 # ── Paths ──────────────────────────────────────────────────────────────
+# ROOT_DIR points to ai-assistant/ directory
 ROOT_DIR = Path(__file__).resolve().parent.parent
+# PROJECT_ROOT points to the actual project root (one level up from ai-assistant/)
+PROJECT_ROOT = ROOT_DIR.parent
+
 DAILY_DIR = ROOT_DIR / "daily"
 KNOWLEDGE_DIR = ROOT_DIR / "knowledge"
 CONCEPTS_DIR = KNOWLEDGE_DIR / "concepts"
@@ -13,7 +17,7 @@ QA_DIR = KNOWLEDGE_DIR / "qa"
 REPORTS_DIR = ROOT_DIR / "reports"
 SCRIPTS_DIR = ROOT_DIR / "scripts"
 HOOKS_DIR = ROOT_DIR / "hooks"
-AGENTS_FILE = ROOT_DIR / "AGENTS.md"
+AGENTS_FILE = PROJECT_ROOT / "AGENTS.md"
 
 INDEX_FILE = KNOWLEDGE_DIR / "index.md"
 LOG_FILE = KNOWLEDGE_DIR / "log.md"

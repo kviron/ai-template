@@ -18,22 +18,6 @@
             }
           }
         ]
-      },
-      {
-        "id": "9510dc7cafb6ebdb",
-        "type": "tabs",
-        "children": [
-          {
-            "id": "ff50273507ab9eb0",
-            "type": "leaf",
-            "state": {
-              "type": "graph",
-              "state": {},
-              "icon": "lucide-git-fork",
-              "title": "Граф"
-            }
-          }
-        ]
       }
     ],
     "direction": "vertical"
@@ -198,11 +182,26 @@
   },
   "active": "a9feadb05756f2eb",
   "lastOpenFiles": [
-    "scripts/flush.log",
+    "ai-assistant/raw/articles/React Performance.md",
+    "ai-assistant/scripts/state.json",
+    "ai-assistant/reports/lint-2026-04-28.md",
+    "ai-assistant/reports",
+    "ai-assistant/scripts/__pycache__/utils.cpython-313.pyc",
+    "ai-assistant/scripts/__pycache__/config.cpython-313.pyc",
+    "ai-assistant/scripts/__pycache__",
+    "ai-assistant/lightrag_config.example.yaml.tmp.2276.1777335193359",
+    "ai-assistant/hooks/session-start.py.tmp.2276.1777335192133",
+    "ai-assistant/scripts/config.py.tmp.2276.1777335190891",
+    "PUBLISH.md.tmp.3192.1777334809481",
+    "PUBLISH.md.tmp.3192.1777334808281",
+    "ai-assistant/daily/2026-04-28.md",
+    "ai-assistant/scripts/flush-context-e0c979af-fb67-4695-8655-51ebc197f440-20260428-030213.md",
+    "ai-assistant/wiki/overview.md",
+    "ai-assistant/wiki/log.md",
+    "ai-assistant/wiki/index.md",
+    "PUBLISH.md",
     "docs/INDEX.md",
-    "docs/INDEX.md.tmp.73192.1777330718688",
     "README.md",
-    "README.md.tmp.73192.1777330699701",
     "docs/STRUCTURE.md",
     "docs/COMPARISON-MEMPALACE.md",
     "docs/MEMORY-COMPILER.md",
@@ -211,24 +210,13 @@
     "docs/OBSIDIAN.md",
     "docs/EXAMPLES.md",
     "docs/README.md",
-    "docs",
     "MEMORY-COMPILER.md",
-    "MEMORY-COMPILER.md.tmp.73192.1777330439335",
-    "knowledge/qa",
-    "knowledge/connections",
-    "knowledge/concepts",
-    "knowledge",
-    "daily",
-    "uv.lock",
     "temp-memory-compiler/README.md",
     "temp-memory-compiler/AGENTS.md",
     "COMPARISON-MEMPALACE.md",
     "LIGHTRAG.md",
     "VECTOR-SEARCH-COMPARISON.md",
     "STRUCTURE.md",
-    "MULTI-AGENT.md",
-    "CLAUDE.md",
-    "AGENTS.md",
-    "Добро пожаловать.md"
+    "MULTI-AGENT.md"
   ]
 }

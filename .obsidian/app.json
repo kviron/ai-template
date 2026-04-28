@@ -1,7 +1,7 @@
 {
   "newFileLocation": "folder",
-  "newFileFolderPath": "raw/articles",
-  "attachmentFolderPath": "raw/assets",
+  "newFileFolderPath": "ai-assistant/raw/articles",
+  "attachmentFolderPath": "ai-assistant/raw/assets",
   "useMarkdownLinks": true,
   "newLinkFormat": "shortest",
   "showUnsupportedFiles": false

@@ -2,6 +2,56 @@
 
 Универсальный шаблон для создания персональных баз знаний, поддерживаемых LLM.
 
+## Установка
+
+### Быстрый старт
+
+```bash
+# 1. Клонируйте репозиторий
+git clone https://github.com/your-username/llm-wiki-template.git
+cd llm-wiki-template
+
+# 2. Запустите скрипт инициализации
+# Linux/Mac:
+chmod +x init.sh
+./init.sh
+
+# Windows:
+init.bat
+
+# 3. Откройте в Obsidian
+# Obsidian → Open folder as vault → выберите директорию
+
+# 4. Откройте в вашем LLM агенте
+claude code .
+# или: cursor . / opencode . и т.д.
+
+# 5. Добавьте первый источник
+# Сохраните статью в ai-assistant/raw/articles/
+
+# 6. Обработайте источник
+ingest ai-assistant/raw/articles/your-file.md
+```
+
+### Ручная установка
+
+Если скрипт не работает, выполните вручную:
+
+```bash
+# 1. Установите зависимости
+pip install -r requirements.txt
+# или: uv sync
+
+# 2. Создайте .env файл (опционально для LightRAG)
+cp ai-assistant/.env.example ai-assistant/.env
+# Отредактируйте и добавьте API ключи
+
+# 3. Создайте конфигурацию LightRAG (опционально)
+cp ai-assistant/lightrag_config.example.yaml ai-assistant/lightrag_config.yaml
+
+# 4. Готово! Начните работать
+```
+
 ## Быстрый старт
 
 ```bash
@@ -17,10 +67,10 @@ claude code .
 # или: cursor . / opencode . и т.д.
 
 # 4. Добавьте первый источник
-# Сохраните статью в raw/articles/
+# Сохраните статью в ai-assistant/raw/articles/
 
 # 5. Обработайте источник
-ingest raw/articles/your-file.md
+ingest ai-assistant/raw/articles/your-file.md
 ```
 
 ## Что это
@@ -61,23 +111,25 @@ compare [A] vs [B]
 
 ```
 template/
-├── raw/                    # Исходные материалы
-│   ├── articles/          # Статьи, туториалы
-│   ├── images/            # Скриншоты, референсы
-│   └── code-examples/     # Примеры кода
-│
-├── wiki/                   # База знаний (управляется LLM)
-│   ├── entities/          # Технологии, библиотеки
-│   ├── concepts/          # Паттерны, принципы
-│   └── sources/           # Саммари источников
-│
-├── daily/                  # Логи разговоров (Memory Compiler)
-├── knowledge/              # Скомпилированные знания
+├── ai-assistant/           # Все файлы AI-ассистента
+│   ├── raw/               # Исходные материалы
+│   │   ├── articles/      # Статьи, туториалы
+│   │   ├── images/        # Скриншоты, референсы
+│   │   └── code-examples/ # Примеры кода
+│   │
+│   ├── wiki/              # База знаний (управляется LLM)
+│   │   ├── entities/      # Технологии, библиотеки
+│   │   ├── concepts/      # Паттерны, принципы
+│   │   └── sources/       # Саммари источников
+│   │
+│   ├── daily/             # Логи разговоров (Memory Compiler)
+│   ├── knowledge/         # Скомпилированные знания
+│   └── hooks/             # Хуки для Memory Compiler
 │
 ├── AGENTS.md              # Схема работы для LLM (основной файл)
 ├── CLAUDE.md              # Симлинк для Claude Code
 │
-└── docs/                   # Документация для людей
+└── docs/                  # Документация для людей
     ├── README.md          # Полное руководство
     ├── EXAMPLES.md        # Примеры использования
     ├── OBSIDIAN.md        # Интеграция с Obsidian

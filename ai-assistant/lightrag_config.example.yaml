@@ -17,7 +17,7 @@ default_search_mode: "hybrid"  # low, high, hybrid
 top_k: 5
 
 # Директория кеша
-working_dir: "./lightrag_cache"
+working_dir: "./ai-assistant/lightrag_cache"
 
 # Автоиндексация при ingest
 auto_index: true
