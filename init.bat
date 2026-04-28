@@ -23,7 +23,7 @@ echo [OK] Python 3 installed
 where uv >nul 2>nul
 if %errorlevel% neq 0 (
     echo [!] uv not installed (optional for Memory Compiler^)
-    echo     Install: pip install uv
+    echo     Install: python -m pip install uv
 ) else (
     echo [OK] uv installed
 )
@@ -39,7 +39,7 @@ if %errorlevel% equ 0 (
     uv sync
 ) else (
     echo Using pip for installation...
-    pip install -r requirements.txt
+    python -m pip install -r requirements.txt
 )
 
 echo [OK] Dependencies installed

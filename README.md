@@ -2,6 +2,11 @@
 
 Универсальный шаблон для создания персональных баз знаний, поддерживаемых LLM.
 
+> [!CAUTION]
+> Используйте только официальный репозиторий и локальные файлы вашего проекта.
+> Не запускайте сторонние «форки сборок» или скрипты из непроверенных источников.
+> Больше деталей: [SECURITY.md](SECURITY.md).
+
 ## Установка
 
 ### Быстрый старт
@@ -107,6 +112,16 @@ expand [тема]
 compare [A] vs [B]
 ```
 
+## Синхронизация агентов
+
+Чтобы Cursor, Claude и другие агенты работали по одной схеме, используйте общий sync-скрипт:
+
+```bash
+python ai-assistant/scripts/sync-agent-configs.py
+# или проверка без записи:
+python ai-assistant/scripts/sync-agent-configs.py --dry-run
+```
+
 ## Структура
 
 ```
@@ -131,27 +146,24 @@ template/
 │
 └── docs/                  # Документация для людей
     ├── README.md          # Полное руководство
-    ├── EXAMPLES.md        # Примеры использования
+    ├── INDEX.md           # Навигация по документации
     ├── OBSIDIAN.md        # Интеграция с Obsidian
     ├── LIGHTRAG.md        # Векторный поиск
-    └── MEMORY-COMPILER.md # Автосохранение разговоров
+    ├── MEMORY-COMPILER.md # Контур памяти через hooks
+    └── MULTI-AGENT.md     # Работа с разными LLM агентами
 ```
 
 ## Документация
 
 ### Для начала работы
 - **[docs/README.md](docs/README.md)** — полное руководство
-- **[docs/EXAMPLES.md](docs/EXAMPLES.md)** — примеры использования
+- **[docs/INDEX.md](docs/INDEX.md)** — навигация по актуальным гайдам
 - **[docs/OBSIDIAN.md](docs/OBSIDIAN.md)** — настройка Obsidian
 
 ### Продвинутые возможности
 - **[docs/LIGHTRAG.md](docs/LIGHTRAG.md)** — векторный поиск (500+ страниц)
 - **[docs/MEMORY-COMPILER.md](docs/MEMORY-COMPILER.md)** — автосохранение разговоров
 - **[docs/MULTI-AGENT.md](docs/MULTI-AGENT.md)** — работа с разными LLM
-
-### Сравнения и архитектура
-- **[docs/COMPARISON-MEMPALACE.md](docs/COMPARISON-MEMPALACE.md)** — vs MemPalace
-- **[docs/STRUCTURE.md](docs/STRUCTURE.md)** — детальная структура
 
 ### Для LLM агентов
 - **[AGENTS.md](AGENTS.md)** — основная схема работы (читают все агенты)
@@ -178,6 +190,11 @@ template/
 ## Лицензия
 
 MIT
+
+## Процессы проекта
+
+- [CHANGELOG.md](CHANGELOG.md) — история изменений шаблона.
+- [SECURITY.md](SECURITY.md) — правила безопасности и доверенных источников.
 
 ## Ссылки
 

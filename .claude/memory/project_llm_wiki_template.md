@@ -11,15 +11,15 @@ tags: [template, knowledge-base, wiki, llm, design, web-development, multi-agent
 
 ## Структура
 
-- `raw/` — исходные материалы (статьи, изображения, код, дизайн-файлы)
-- `wiki/` — база знаний, управляемая LLM
+- `ai-assistant/raw/` — исходные материалы (статьи, изображения, код, дизайн-файлы)
+- `ai-assistant/wiki/` — база знаний, управляемая LLM
 - `AGENTS.md` — универсальная схема работы для всех LLM
 - `CLAUDE.md` — симлинк на AGENTS.md (для Claude Code)
 - `.cursorrules` — конфигурация для Cursor
 - `.windsurfrules` — конфигурация для Windsurf
 - `.aider.conf.yml` — конфигурация для Aider
 - `README.md` — документация для пользователя
-- `EXAMPLES.md` — примеры использования
+- `docs/INDEX.md` — навигация по документации
 - `OBSIDIAN.md` — интеграция с Obsidian
 - `MULTI-AGENT.md` — работа с разными LLM агентами
 
@@ -36,7 +36,7 @@ tags: [template, knowledge-base, wiki, llm, design, web-development, multi-agent
 
 1. Скопировать шаблон в новую директорию
 2. Открыть в любом LLM агенте
-3. Добавить первый источник в `raw/`
+3. Добавить первый источник в `ai-assistant/raw/`
 4. Запустить `ingest [путь]`
 5. Начать задавать вопросы и накапливать знания
 
@@ -50,8 +50,8 @@ tags: [template, knowledge-base, wiki, llm, design, web-development, multi-agent
 
 ## Интеграция с Obsidian
 
-- Настроена автозагрузка изображений в `raw/assets/`
-- Новые файлы сохраняются в `raw/articles/`
+- Настроена автозагрузка изображений в `ai-assistant/raw/assets/`
+- Новые файлы сохраняются в `ai-assistant/raw/articles/`
 - Используются Wikilinks `[[Page]]`
 - Конфигурация в `.obsidian/app.json`
 

@@ -1,6 +1,6 @@
 # Работа с разными LLM агентами
 
-Этот шаблон LLM Wiki поддерживает работу с любыми LLM агентами. Все они следуют одной схеме работы, описанной в [AGENTS.md](AGENTS.md).
+Все агенты работают по единой схеме из `AGENTS.md`.
 
 ## Поддерживаемые агенты
 
@@ -50,26 +50,23 @@ AGENTS.md                    # Основная схема (полная док�
 
 Вы можете работать с одной и той же вики разными агентами:
 
-### Сценарий 1: Основная работа в Claude Code, быстрые правки в Cursor
+### Сценарий 1: Claude + Cursor
 
 ```bash
-# Утром: работаете в Claude Code
+# Работа в Claude Code
 claude code .
-> ingest raw/articles/new-article.md
+> ingest ai-assistant/raw/articles/new-article.md
 
-# Днём: быстрая правка в Cursor
+# Работа в Cursor
 cursor .
-# Cursor автоматически загрузит .cursorrules и поймёт структуру
 ```
 
-### Сценарий 2: Исследование в OpenCode, структурирование в Claude
+### Сценарий 2: OpenCode + Claude
 
 ```bash
-# Исследуете тему в OpenCode
 opencode .
 > expand React Server Components
 
-# Структурируете результаты в Claude Code
 claude code .
 > lint
 > overview
@@ -78,17 +75,16 @@ claude code .
 ### Сценарий 3: Командная строка с Aider
 
 ```bash
-# Быстрая обработка источника через CLI
 aider
-> ingest raw/articles/article.md
+> ingest ai-assistant/raw/articles/article.md
 ```
 
 ## Синхронизация между агентами
 
 Все агенты работают с одними и теми же файлами:
-- `wiki/index.md` — общий индекс
-- `wiki/log.md` — общая история изменений
-- `wiki/overview.md` — общий синтез
+- `ai-assistant/wiki/index.md` — общий индекс
+- `ai-assistant/wiki/log.md` — общая история изменений
+- `ai-assistant/wiki/overview.md` — общий синтез
 
 **Важно**: Каждый агент обновляет `log.md` при выполнении операций, поэтому вы всегда видите полную историю независимо от того, какой агент использовался.
 
@@ -131,7 +127,7 @@ aider
    query: Compare React vs Vue
    lint: Fix orphan pages
    ```
-4. **Разрешайте конфликты** в wiki/index.md и wiki/log.md
+4. **Разрешайте конфликты** в `ai-assistant/wiki/index.md` и `ai-assistant/wiki/log.md`
 5. **Каждый может использовать свой агент** — схема работы одинаковая
 
 ## Пример git workflow
@@ -142,7 +138,7 @@ git pull
 
 # Работаете с вики
 claude code .
-> ingest raw/articles/new-article.md
+> ingest ai-assistant/raw/articles/new-article.md
 
 # Коммитите изменения
 git add .
@@ -204,7 +200,7 @@ schema: AGENTS.md
 → Запустите `lint` для проверки консистентности
 
 ### Конфликты при git merge
-→ Обычно в wiki/index.md и wiki/log.md
+→ Обычно в `ai-assistant/wiki/index.md` и `ai-assistant/wiki/log.md`
 → Разрешайте вручную, сохраняя обе версии изменений
 
 ## Заключение

@@ -1,0 +1,2 @@
+# Base template has no mandatory third-party runtime dependencies.
+# Add project-specific packages here when needed.

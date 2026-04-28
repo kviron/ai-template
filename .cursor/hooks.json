@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "hooks": {
+    "sessionStart": [
+      {
+        "type": "command",
+        "command": "uv run python ai-assistant/hooks/session-start.py",
+        "timeout": 15
+      }
+    ],
+    "preCompact": [
+      {
+        "type": "command",
+        "command": "uv run python ai-assistant/hooks/pre-compact.py",
+        "timeout": 10
+      }
+    ],
+    "sessionEnd": [
+      {
+        "type": "command",
+        "command": "uv run python ai-assistant/hooks/session-end.py",
+        "timeout": 10
+      }
+    ]
+  }
+}

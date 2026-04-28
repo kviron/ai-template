@@ -193,7 +193,7 @@ type: source
 date: 2026-04-27
 source_type: article | paper | video | code | design
 url: https://example.com/article
-raw_path: raw/articles/filename.md
+raw_path: ai-assistant/raw/articles/filename.md
 tags: [react, performance, optimization]
 ---
 
@@ -296,7 +296,7 @@ date: 2026-04-27
 - Скриншоты UI сохранять в `ai-assistant/raw/images/`
 - Дизайн-файлы в `ai-assistant/raw/design-files/`
 - При обработке изображения: описать что на нём, выделить ключевые элементы
-- Ссылаться на изображения из wiki-страниц: `![описание](../raw/images/filename.png)`
+- Ссылаться на изображения из wiki-страниц: `![описание](../raw/images/filename.png)` или абсолютным путём `ai-assistant/raw/images/filename.png`
 
 ### Примеры кода
 - Сохранять полные примеры в `ai-assistant/raw/code-examples/`

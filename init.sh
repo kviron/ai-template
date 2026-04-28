@@ -21,7 +21,7 @@ echo "✓ Python 3 установлен"
 
 if ! command -v uv &> /dev/null; then
     echo "⚠ uv не установлен (опционально для Memory Compiler)"
-    echo "  Установите: pip install uv"
+    echo "  Установите: python3 -m pip install uv"
 else
     echo "✓ uv установлен"
 fi
@@ -36,7 +36,7 @@ if command -v uv &> /dev/null; then
     uv sync
 else
     echo "Используем pip для установки..."
-    pip install -r requirements.txt
+    python3 -m pip install -r requirements.txt
 fi
 
 echo "✓ Зависимости установлены"
